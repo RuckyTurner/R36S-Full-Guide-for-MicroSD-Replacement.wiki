@@ -11,7 +11,7 @@ There’s also some few key configurations that are essential to get the best ou
 **Disclaimer:** I’m not a programmer or an engineer. I’m just someone who bought this console and managed to get things working and optimized with little to no prior knowledge (it turned out to be much simpler than I expected). Given how many confused posts I’ve seen on Reddit, I’m putting this together simply to help others avoid the struggle.
 
 
-## Before Buying!
+## Before Buying
 
 **Beware of Clones**
 
@@ -39,7 +39,7 @@ The R36S comes preloaded with over 15,000 games (64GB card).
 * PSP (partial)
 * Nintendo 64 (limited)
 
-## Performance by Platform:
+## Performance by Platform
 
 **Excellent:**
 * NES / SNES / Mega Drive
@@ -51,15 +51,14 @@ The R36S comes preloaded with over 15,000 games (64GB card).
 * Nintendo DS: _Screen switching with L2/R2_ ; _Right analog stick simulates touch_
 * PSP: _Light games run well ; Heavy games (e.g., God of War) may not run smoothly_
 
-[PSP games and recommended settings](https://github.com/jserodio/rg351p-ppsspp-settings/wiki)
-
 **Limited:** 
 * For Nintendo 64, performance varies by game.
 
+[PSP games and recommended settings](https://github.com/jserodio/rg351p-ppsspp-settings/wiki)
 [N64 games and recommended settings](https://docs.google.com/spreadsheets/d/e/2PACX-1vQrnqN-SW5xPtu9Apk9qw5jcROI4f0ibio_KxkwPKk4JK5O_I6qwBbmnxNz7FDNkZ32yplxzJjD8hu8/pubhtml#)
 
 
-## Essential RetroArch Hotkeys (During Game)
+## Essential RetroArch Hotkeys
 
 Let's get the HOTKEY situation out of the way first:
 
@@ -80,7 +79,7 @@ These are basic adjustments, just trust me bro.
 
 * **Reduce overheating (if needed):** _Start → Advanced Settings → Default Emulator Governor → ON DEMAND (instead of Performance)_
 
-* **Show battery status in the interface**: * _Start → Interface Settings → Show Battery Status → Icon and Text_
+* **Show battery status in the interface**: _Start → Interface Settings → Show Battery Status → Icon and Text_
 
 * **Improving game image quality:** _Inside any game: → Select + X → Quick Menu → Settings → Video → Aspect Ratio → Core Provided; Bilinear Filtering → ON_
 
