@@ -82,26 +82,14 @@ This ensures your N64 games run as smoothly as possible while maintaining decent
 
 ## General Optimization Settings
 
-These are basic adjustments, but trust me bro.
+These are basic adjustments, just trust me bro.
 
-**Reduce overheating (if needed)**
-* _Start → Advanced Settings → Default Emulator Governor → ON DEMAND (instead of Performance)_
 
-This lowers temperatures without a noticeable impact on performance.
+* **Reduce overheating (if needed):** _Start → Advanced Settings → Default Emulator Governor → ON DEMAND (instead of Performance)_
 
-**Show battery status in the interface**
-* _Start → Interface Settings → Show Battery Status → Icon and Text_
+* **Show battery status in the interface**: * _Start → Interface Settings → Show Battery Status → Icon and Text_
 
-**Improving game image quality**
-
-**Inside any game:**
-
-* _Select + X → Quick Menu → Settings → Video_
-
-**Recommended settings:**
-
-* _Aspect Ratio → Core Provided_
-* _Bilinear Filtering → ON_
+* **Improving game image quality:** _Inside any game: → Select + X → Quick Menu → Settings → Video → Aspect Ratio → Core Provided; Bilinear Filtering → ON_
 
 **Then:**
 
