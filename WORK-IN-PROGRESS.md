@@ -58,7 +58,6 @@ The R36S comes preloaded with over 15,000 games (64GB card).
 
 [N64 games and recommended settings](https://docs.google.com/spreadsheets/d/e/2PACX-1vQrnqN-SW5xPtu9Apk9qw5jcROI4f0ibio_KxkwPKk4JK5O_I6qwBbmnxNz7FDNkZ32yplxzJjD8hu8/pubhtml#)
 
-_**BY TWEAKING SOME SETTINGS, WE CAN HAVE THAT FIXED!**_
 
 ## Optimizing N64 - RETROARCH
 
