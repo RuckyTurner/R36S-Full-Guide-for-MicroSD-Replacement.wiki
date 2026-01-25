@@ -59,6 +59,38 @@ The R36S comes preloaded with over 15,000 games (64GB card).
 [N64 games and recommended settings](https://docs.google.com/spreadsheets/d/e/2PACX-1vQrnqN-SW5xPtu9Apk9qw5jcROI4f0ibio_KxkwPKk4JK5O_I6qwBbmnxNz7FDNkZ32yplxzJjD8hu8/pubhtml#)
 
 
+## Essential RetroArch Hotkeys (During Game)
+
+Let's get the HOTKEY situation out of the way first:
+
+* **Exit Game:** SELECT + START (press one time, then another).
+* **Save State:** SELECT + R1.
+* **Load State:** SELECT + L1.
+* **Open RetroArch Menu:** SELECT + X (or Fn + X in newer ArkOS).
+* **Fast Forward:** SELECT + R2.
+* **Reset Game (careful):** SELECT + B.
+* **Toggle Menu/Pause:** SELECT + A. 
+
+[Detailed Keybinds](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---rg351mp#q-what-are-the-global-event-keys-and-emulator-event-keys-in-ArkOS)
+
+## General Optimization Settings
+
+These are basic adjustments, just trust me bro.
+
+
+* **Reduce overheating (if needed):** _Start → Advanced Settings → Default Emulator Governor → ON DEMAND (instead of Performance)_
+
+* **Show battery status in the interface**: * _Start → Interface Settings → Show Battery Status → Icon and Text_
+
+* **Improving game image quality:** _Inside any game: → Select + X → Quick Menu → Settings → Video → Aspect Ratio → Core Provided; Bilinear Filtering → ON_
+
+**Then:**
+
+* _Settings → Configuration_ _→ Save Configuration on Quit → ON → Use Global Core Options File → ON_
+
+This improves older games by smoothing out pixelated graphics.
+
+
 ## Optimizing N64 - RETROARCH
 
 I did this to get the best out of N64 and so far, so good, but some games might need other emulators. For now, I'll leave this one here, given it's working alright for me:
@@ -77,22 +109,3 @@ I did this to get the best out of N64 and so far, so good, but some games might 
 **Save Settings:** 
 * _Go back to the menu → Personalization → Save Core Personalization_
 * _Back out twice → Exit RetroArch_ 
-
-This ensures your N64 games run as smoothly as possible while maintaining decent graphics. 
-
-## General Optimization Settings
-
-These are basic adjustments, just trust me bro.
-
-
-* **Reduce overheating (if needed):** _Start → Advanced Settings → Default Emulator Governor → ON DEMAND (instead of Performance)_
-
-* **Show battery status in the interface**: * _Start → Interface Settings → Show Battery Status → Icon and Text_
-
-* **Improving game image quality:** _Inside any game: → Select + X → Quick Menu → Settings → Video → Aspect Ratio → Core Provided; Bilinear Filtering → ON_
-
-**Then:**
-
-* _Settings → Configuration_ _→ Save Configuration on Quit → ON → Use Global Core Options File → ON_
-
-This improves older games by smoothing out pixelated graphics.
