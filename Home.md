@@ -8,6 +8,8 @@ There’s also some few key configurations that are essential to get the best ou
 2. The process of getting your data out of the old microSD card into a new one
 3. How to install PortsMaster and get Stardew Valley running (little treat from yours truly)
 
+**Disclaimer:** I’m not a programmer or an engineer. I’m just someone who bought this console and managed to get things working and optimized with little to no prior knowledge (it turned out to be much simpler than I expected). Given how many confused posts I’ve seen on Reddit, I’m putting this together simply to help others avoid the struggle.
+
 
 ## Before Buying!
 
@@ -27,14 +29,14 @@ I bought mine [here](https://pt.aliexpress.com/item/1005007171179962.html?spm=a2
 The R36S comes preloaded with over 15,000 games (64GB card).
 
 **Supported Consoles:**
-_NES / SNES / Mega Drive_
-_Game Boy / GBC / GBA_
-_PlayStation 1_
-_Dreamcast_
-_Nintendo DS_
-_Neo Geo / Arcade_
-_PSP (partial)_
-_Nintendo 64 (limited)_
+* NES / SNES / Mega Drive
+* Game Boy / GBC / GBA
+* PlayStation 1
+* Dreamcast
+* Nintendo DS
+* Neo Geo / Arcade
+* PSP (partial)
+* Nintendo 64 (limited)
 
 ## Performance by Platform:
 
@@ -55,4 +57,25 @@ _Nintendo 64 (limited)_
 
 [Here’s a detailed spreadsheet with game-specific notes and settings](https://docs.google.com/spreadsheets/d/e/2PACX-1vQrnqN-SW5xPtu9Apk9qw5jcROI4f0ibio_KxkwPKk4JK5O_I6qwBbmnxNz7FDNkZ32yplxzJjD8hu8/pubhtml#)
 
-_**BUT BY TWEAKING SOME SETTINGS, WE CAN HAVE THAT FIXED!**_
+_**BY TWEAKING SOME SETTINGS, WE CAN HAVE THAT FIXED!**_
+
+## Optimizing N64 - RETROARCH
+
+I did this to get the best out of N64 and so far, so good, but some games might need other emulators. For now, I'll leave this one here, given it's working alright for me:
+
+* _Press Start → Emulator Config → N64_
+* _Emulator: RetroArch_
+* _Core: ParaLLEl_N64_
+* _CPU Governor: Performance_
+
+**In-Game Core Options:** 
+* _Press Select + X → Core Options_
+* _GFX Accuracy: Medium_
+* _GFX Plugin: Rice_
+* _Resolution: 640×480_
+
+**Save Settings:** 
+* _Go back to the menu → Personalization → Save Core Personalization_
+* _Back out twice → Exit RetroArch_ 
+
+This ensures your N64 games run as smoothly as possible while maintaining decent graphics. 
