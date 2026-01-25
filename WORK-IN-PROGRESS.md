@@ -4,8 +4,8 @@ That said, it’s not perfect out of the box. While the hardware itself is surpr
 There’s also some few key configurations that are essential to get the best out of the console.
 
 **So, I'll be covering 3 things here:**
-1. Prepare your console for backup, by changing a few settings to make it as good as possible for smooth gaming
-2. The process of getting your data out of the old microSD card into a new one
+1. We'll prepare your console for backup. You'll tweak some settings and optimize emulators to make everything as good as possible for smooth gaming (this is done first, so your ArkOS keeps these optimizations when you install it on your new MicroSD)
+2. Getting ArkOS with your data out of the old microSD card into a new one (if you've played games, their saves will be kept)
 3. How to install PortsMaster and get Stardew Valley running (little treat from yours truly)
 
 **Disclaimer:** I’m not a programmer or an engineer. I’m just someone who bought this console and managed to get things working and optimized with little to no prior knowledge (it turned out to be much simpler than I expected). Given how many confused posts I’ve seen on Reddit, I’m putting this together simply to help others avoid the struggle.
@@ -79,3 +79,32 @@ I did this to get the best out of N64 and so far, so good, but some games might 
 * _Back out twice → Exit RetroArch_ 
 
 This ensures your N64 games run as smoothly as possible while maintaining decent graphics. 
+
+## General Optimization Settings
+
+These are basic adjustments, but trust me bro.
+
+**Reduce overheating (if needed)**
+* _Start → Advanced Settings → Default Emulator Governor → ON DEMAND (instead of Performance)_
+
+This lowers temperatures without a noticeable impact on performance.
+
+**Show battery status in the interface**
+* _Start → Interface Settings → Show Battery Status → Icon and Text_
+
+**Improving game image quality**
+
+**Inside any game:**
+
+* _Select + X → Quick Menu → Settings → Video_
+
+**Recommended settings:**
+
+* _Aspect Ratio → Core Provided_
+* _Bilinear Filtering → ON_
+
+**Then:**
+
+* _Settings → Configuration_ _→ Save Configuration on Quit → ON → Use Global Core Options File → ON_
+
+This improves older games by smoothing out pixelated graphics.
