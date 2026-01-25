@@ -14,6 +14,7 @@ There’s also some few key configurations that are essential to get the best ou
 ## Before Buying!
 
 **Beware of Clones**
+
 The R36S is already, technically, a “clone” inspired by the Anbernic RG35XX, but there are “clones of the clone”.
 
 **Problematic clones usually have:**
