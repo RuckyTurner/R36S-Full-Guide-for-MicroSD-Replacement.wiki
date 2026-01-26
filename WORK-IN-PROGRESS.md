@@ -108,3 +108,29 @@ I did this to get the best out of N64 and so far, so good, but some games might 
 **Save Settings:** 
 * _Go back to the menu → Personalization → Save Core Personalization_
 * _Back out twice → Exit RetroArch_ 
+
+## PSP Configuration / Optimization
+
+So, for the PSP configs (still using the crappy SD card that comes with the R36S) we’re going to do a bit of a switcharoo frompc to console. This is all a long process but bear with me! you only need to do this once, and it’ll be baked into your backup forever. It's worth it I promise.
+
+**On your PC:**
+* Remove the memory card
+* Download the cheat.db file [HERE](https://github.com/Saramagrean/CWCheat-Database-Plus-)
+
+**Copy it to:** _EASYROOMS/PSP/PPSSPP/PSP/Cheats_
+
+**On the console (inside the PSP Emulator):**
+* Press R3 → Settings
+
+**Recommended settings:**
+* Render Resolution: 1x PSP
+* Frame Skip: 8
+* Frame Skipping Type: FPS Percentage
+* PSP Clock: 555 (use at your own risk)
+* Ignore Bad Memory Access: ON
+* Optional: Skip Buffer Effects → improves FPS but reduces graphics quality
+
+## PORTSMASTER INSTALLATION
+
+We’ll now install PortsMaster so you can eventually play PC games on your console. This is the last step before we move on to actually changing the microSD card.
+
