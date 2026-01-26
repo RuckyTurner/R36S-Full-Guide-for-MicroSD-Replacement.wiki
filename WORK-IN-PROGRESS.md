@@ -130,7 +130,21 @@ So, for the PSP configs (still using the crappy SD card that comes with the R36S
 * Ignore Bad Memory Access: ON
 * Optional: Skip Buffer Effects → improves FPS but reduces graphics quality
 
-## PORTSMASTER INSTALLATION
+## PORTMASTER INSTALLATION
 
-We’ll now install PortsMaster so you can eventually play PC games on your console. This is the last step before we move on to actually changing the microSD card.
+We’ll now install PortMaster so you can eventually play PC games on your console. This is the last step before we move on to actually changing the microSD card.
+
+**DON'T SKIP STEPS!**
+
+1. Connect the MicroSD card to your PC again
+2. Download Install.Full.PortMaster.sh + mono-6.12.0.122-aarch64.squashfs [here](https://mega.nz/folder/KwcH2LqB#GIGhl4TBq_pe_g4AvUG_Vg)
+3. Go to EASYROOMS → find PORTS folder (if there isn't one, create it) → Paste "Install.Full.PortMaster.sh" there
+4. Put the MicroSD back to your console, turn it on, find the "ports" emulator, select it, let it work.
+5. Back to your computer, connect the MicroSD back to your pc (never forget to turn off the console safely through the menu)
+6. Open EASYROOMS → find TOOLS → PortMaster → libs
+7. Paste "mono-6.12.0.122-aarch64.squashfs" there
+
+## PortMaster Game Installation
+
+We’ll now install a game so you know how the process works. I’ve included Stardew Valley as a little gift, you’re welcome. Other compatible games can be found on the [Ports website](https://portmaster.games)
 
