@@ -115,7 +115,7 @@ So, for the PSP configs (still using the crappy SD card that comes with the R36S
 
 **On your PC:**
 * Remove the memory card
-* Download the cheat.db file [HERE](https://github.com/Saramagrean/CWCheat-Database-Plus-)
+* Download the cheat.db file [HERE](https://mega.nz/fm/3p83SbBA)
 
 **Copy it to:** _EASYROOMS/PSP/PPSSPP/PSP/Cheats_
 
@@ -143,8 +143,23 @@ We’ll now install PortMaster so you can eventually play PC games on your conso
 5. Back to your computer, connect the MicroSD back to your pc (never forget to turn off the console safely through the menu)
 6. Open EASYROOMS → find TOOLS → PortMaster → libs
 7. Paste "mono-6.12.0.122-aarch64.squashfs" there
+8. You can put the MicroSD back into the console, let it initialize, do its thing.
 
 ## PortMaster Game Installation
 
 We’ll now install a game so you know how the process works. I’ve included Stardew Valley as a little gift, you’re welcome. Other compatible games can be found on the [Ports website](https://portmaster.games)
+
+1. MicroSD back to your PC
+2. Download StardewValley.rar [here](https://mega.nz/fm/3p83SbBA)
+3. Unzip it (Left click, extract files here)
+4. Paste the .sh file + folder on EASYROOMS → ports
+5. MicroSD back to console to test if it's working
+
+IT SHOULD WORK AS LONG AS YOU DON'T SKIP STEPS!
+
+and now, FINALLY
+
+## MicroSD Backup and Replacement
+
+Okay, that was a bit hardcore, but we’re done. I just wanted to make sure you get the best possible experience with this console. For the price, it’s honestly one of the best devices out there, and I genuinely love it so I want you to enjoy it as much as I do. This is the setup I ended up with after a some trial and error, and it gave me zero problems. No crashes, no corrupted games, nothing. I hope it works just as well for you.
 
