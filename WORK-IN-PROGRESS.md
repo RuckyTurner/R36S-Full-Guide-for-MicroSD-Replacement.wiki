@@ -152,10 +152,12 @@ We’ll now install a game so you know how the process works. I’ve included St
 1. MicroSD back to your PC
 2. Download StardewValley.rar [here](https://mega.nz/fm/3p83SbBA)
 3. Unzip it (Left click, extract files here)
-4. Paste the .sh file + folder on EASYROOMS → ports
+4. Paste the .sh file + folder on EASYROMS → ports
 5. MicroSD back to console to test if it's working
 
 IT SHOULD WORK AS LONG AS YOU DON'T SKIP STEPS!
+
+**Also, you can backup the whole EASYROMS folder to your PC to save the games, just in case some shit happens.**
 
 and now, FINALLY
 
