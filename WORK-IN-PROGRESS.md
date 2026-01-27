@@ -163,3 +163,11 @@ and now, FINALLY
 
 Okay, that was a bit hardcore, but we’re done. I just wanted to make sure you get the best possible experience with this console. For the price, it’s honestly one of the best devices out there, and I genuinely love it so I want you to enjoy it as much as I do. This is the setup I ended up with after a some trial and error, and it gave me zero problems. No crashes, no corrupted games, nothing. I hope it works just as well for you.
 
+1. Download [Win32 Disk Imager](https://win32diskimager.org/download/)
+2. Insert the old microSD card back into your PC
+3. Open Win32 Disk Imager → Click the folder icon → Create a new folder called R36S IMAGE → Before saving, name the file r36sbackup.img (make sure you manually type .img)
+4. On the right side, under Device, select the drive letter where your R36S is mounted → It should show something like “R36S OS” (NOT EASYROMS)
+5. Click Read
+
+The process takes around 40 minutes to 1 hour. LET IT COOK!
+
