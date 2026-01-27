@@ -190,3 +190,7 @@ Back in Win32 Disk Imager:
 
 _**You can finally go back to your console. It might take a little longer to start this time since it’s setting everything up, but once it boots, everything should be working perfectly.**_
 
+_I use this method so I always have a backup file that’s fully optimized, with all my settings, PortsMaster, and port games already set up. I do the “read” process in Win32 Disk Imager from time to time to back up my save files, but so far I haven’t had any problems with them._
+
+_I also give this console as a gift sometimes, and having a ready-to-go backup that I can just upload to a microSD card with everything set up is honestly awesome. It's A LOT the first time but it’s an one-time job._
+
