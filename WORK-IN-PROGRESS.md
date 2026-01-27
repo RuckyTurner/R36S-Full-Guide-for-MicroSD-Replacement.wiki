@@ -171,3 +171,20 @@ Okay, that was a bit hardcore, but we’re done. I just wanted to make sure you 
 
 The process takes around 40 minutes to 1 hour. LET IT COOK!
 
+Once that’s done, grab your new microSD card.
+
+1. Plug it into your PC → You can rename it if you want
+2. Right-click the Start button → Disk Management → Find your new microSD card → Delete all volumes/partitions on the new card
+3. Right-click the unallocated space → New Simple Volume → Next → Next → Assign a drive letter → Do not format the volume → Finish
+
+Your new microSD card is now ready for ArkOS
+
+Back in Win32 Disk Imager:
+1. Under the Device option, select the drive letter of your new microSD card
+2. Click the folder icon and navigate to your R36S IMAGE folder → Select your backup file (r36sbackup.img)
+3. Select READ and let it cook, takes time.
+
+
+
+_**You can finally go back to your console. It might take a little longer to start this time since it’s setting everything up, but once it boots, everything should be working perfectly.**_
+
