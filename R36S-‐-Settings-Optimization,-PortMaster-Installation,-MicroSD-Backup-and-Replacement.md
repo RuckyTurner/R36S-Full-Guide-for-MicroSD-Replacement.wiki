@@ -115,7 +115,7 @@ So, for the PSP configs (still using the crappy SD card that comes with the R36S
 
 **On your PC:**
 * Remove the memory card
-* Download the cheat.db file [HERE](https://mega.nz/fm/3p83SbBA)
+* Download the cheat.db file [HERE](https://mega.nz/folder/KwcH2LqB#GIGhl4TBq_pe_g4AvUG_Vg)
 
 **Copy it to:** _EASYROOMS/PSP/PPSSPP/PSP/Cheats_
 
@@ -150,7 +150,7 @@ We’ll now install PortMaster so you can eventually play PC games on your conso
 We’ll now install a game so you know how the process works. I’ve included Stardew Valley as a little gift, you’re welcome. Other compatible games can be found on the [Ports website](https://portmaster.games)
 
 1. MicroSD back to your PC
-2. Download StardewValley.rar [here](https://mega.nz/fm/3p83SbBA)
+2. Download StardewValley.rar [here](https://mega.nz/folder/KwcH2LqB#GIGhl4TBq_pe_g4AvUG_Vg)
 3. Unzip it (Left click, extract files here)
 4. Paste the .sh file + folder on EASYROMS → ports
 5. MicroSD back to console to test if it's working
