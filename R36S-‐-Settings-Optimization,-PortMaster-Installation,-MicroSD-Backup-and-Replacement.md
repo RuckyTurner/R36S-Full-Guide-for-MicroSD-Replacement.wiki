@@ -8,6 +8,8 @@ There’s also some few key configurations that are essential to get the best ou
 2. Getting ArkOS with your data out of the old microSD card into a new one (if you've played games, their saves will be kept)
 3. How to install PortsMaster and get Stardew Valley running (little treat from yours truly)
 
+**I KNOW the order seems weird, but especially if you've already started playing, marked favorites, have game saves, etc, this will keep your data as is. Probably not the most practical guide for someone who just got the console and it's totally fresh.**
+
 **Disclaimer:** I’m not a programmer or an engineer. I’m just someone who bought this console and managed to get things working and optimized with little to no prior knowledge (it turned out to be much simpler than I expected). Given how many confused posts I’ve seen on Reddit, I’m putting this together simply to help others avoid the struggle.
 
 
