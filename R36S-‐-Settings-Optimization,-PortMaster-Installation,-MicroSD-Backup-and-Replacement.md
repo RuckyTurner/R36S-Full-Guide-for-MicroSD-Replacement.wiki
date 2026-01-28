@@ -55,7 +55,10 @@ The R36S comes preloaded with over 15,000 games (64GB card).
 * For Nintendo 64, performance varies by game.
 
 [PSP games and recommended settings](https://github.com/jserodio/rg351p-ppsspp-settings/wiki)
+
 [N64 games and recommended settings](https://docs.google.com/spreadsheets/d/e/2PACX-1vQrnqN-SW5xPtu9Apk9qw5jcROI4f0ibio_KxkwPKk4JK5O_I6qwBbmnxNz7FDNkZ32yplxzJjD8hu8/pubhtml#)
+
+[Dreamcast Hotkeys setup](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Dreamcast-(dc))
 
 
 ## Essential RetroArch Hotkeys
@@ -108,6 +111,9 @@ I did this to get the best out of N64 and so far, so good, but some games might 
 **Save Settings:** 
 * _Go back to the menu → Personalization → Save Core Personalization_
 * _Back out twice → Exit RetroArch_ 
+
+Check [this link](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-(n64)) for N64 RICE plugin
+
 
 ## PSP Configuration / Optimization
 
@@ -193,4 +199,6 @@ _**You can finally go back to your console. It might take a little longer to sta
 _I use this method so I always have a backup file that’s fully optimized, with all my settings, PortsMaster, and port games already set up. I do the “read” process in Win32 Disk Imager from time to time to back up my save files, but so far I haven’t had any problems with them._
 
 _I also give this console as a gift sometimes, and having a ready-to-go backup that I can just upload to a microSD card with everything set up is honestly awesome. It's A LOT the first time but it’s an one-time job._
+
+A fellow redditor provided me with his link for [Modified dArkOS firmware with hardware layer compatibility](https://github.com/southoz/dArkOS-G80CA-RE/wiki) , in case you already know how this goes
 
